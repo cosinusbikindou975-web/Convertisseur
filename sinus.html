@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FC vers USD - Convertisseur</title>
+    <link rel="stylesheet" href="sinus.css">
+</head>
+<body>
+    <div class="card">
+        <a href="index.html" class="back-link">← Retour</a>
+        
+        <h2>FC vers USD</h2>
+        <p class="subtitle">Entrez le taux et le montant en FC à convertir</p>
+
+        <div class="input-group">
+            <label for="nombre1">Taux du jour (FC)</label>
+            <input type="number" id="nombre1" placeholder="Ex: 2800" step="any">
+        </div>
+
+        <div class="input-group">
+            <label for="nombre2">Montant (FC)</label>
+            <input type="number" id="nombre2" placeholder="Ex: 140000" step="any">
+        </div>
+
+        <div class="input-group">
+            <label for="resultat">Résultat (USD)</label>
+            <input type="text" id="resultat" placeholder="0.00 $" readonly class="result-input">
+        </div>
+
+        <div class="btn-group">
+            <button onclick="calcule()" class="btn btn-primary">Convertir</button>
+            <button onclick="reinitialiser()" class="btn btn-secondary">Réinitialiser</button>
+        </div>
+    </div>
+
+    <script src="sinus.js"></script>
+</body>
+</html>
